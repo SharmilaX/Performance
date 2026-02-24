@@ -1,8 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.user.config.health.ApplicationHealthIndicatorTest
--------------------------------------------------------------------------------
-Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.046 s <<< FAILURE! - in com.user.config.health.ApplicationHealthIndicatorTest
-testHealth  Time elapsed: 0.046 s  <<< ERROR!
-java.lang.NullPointerException: Cannot invoke "org.springframework.boot.actuate.health.Health.getStatus()" because "health" is null
-	at com.user.config.health.ApplicationHealthIndicatorTest.testHealth(ApplicationHealthIndicatorTest.java:17)
-

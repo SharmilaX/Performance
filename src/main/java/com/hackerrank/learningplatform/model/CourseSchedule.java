@@ -10,6 +10,7 @@ import java.util.Objects;
 public class CourseSchedule {
   
     // Your code here
+    @Column(name = "day_of_week")
     private DayOfWeek day;
     private LocalTime startTime;
     private LocalTime endTime;
